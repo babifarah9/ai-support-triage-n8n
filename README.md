@@ -61,7 +61,7 @@ curl -X POST http://localhost:5678/webhook-test/support-triage-intake \
 
 ## License
 
-No code license is granted until the repository owner explicitly adds one. Review n8n's Sustainable Use License and any third-party obligations before commercial redistribution.
+This repository's original workflow template, scripts, and documentation are licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Bassem Abi-Farah. MIT allows reuse, modification, redistribution, and commercial use provided the copyright and license notice are retained. n8n itself and third-party services remain subject to their respective licenses and terms; review n8n's Sustainable Use License for hosted or commercial deployments.
 
 ## Attribution
 
