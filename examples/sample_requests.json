@@ -1,0 +1,27 @@
+[
+  {
+    "message_id": "EX-001",
+    "source": "Web Form",
+    "raw_message": "Our admin cannot access the usage settings page; the browser shows HTTP 403."
+  },
+  {
+    "message_id": "EX-002",
+    "source": "Email",
+    "raw_message": "Can you add a scheduled CSV export for subscription usage reports? Our analysts need it each Friday."
+  },
+  {
+    "message_id": "EX-003",
+    "source": "Support Portal",
+    "raw_message": "Invoice #7318 shows a charge of $1,150 but our contract rate is $925/month. Please review the discrepancy."
+  },
+  {
+    "message_id": "EX-004",
+    "source": "Email",
+    "raw_message": "Do you have setup documentation for integrating SAML with our identity provider? We need the metadata URL."
+  },
+  {
+    "message_id": "EX-005",
+    "source": "Web Form",
+    "raw_message": "The reports portal is unavailable to our entire finance department this afternoon. Multiple users cannot load it."
+  }
+]
